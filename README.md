@@ -1,11 +1,16 @@
-# AKIRA-C137
+# Hi there 👋
 
-### Ideas in orbit. Projects in progress.
+- 👋 I'm Akira
+- 🔭 I like exploring ideas and turning them into small projects
+- 🛠️ I share experiments and works in progress here
+- 🌱 I learn by building and sharing what I discover
+- 📦 New projects will show up here as they're ready
 
-Hi, I'm Akira. I'm building a public home for experiments and projects as they take shape.
+## Projects & experiments
 
-- Curious ideas, turned into small builds
-- Progress shared along the way
-- Useful projects released when they're ready
+A growing collection of small builds, useful ideas, and things I'm learning along the way.
 
-If something here catches your eye, leave a ⭐ and follow along.
+## Follow along
+
+- ⭐ Star a project if you find it useful
+- 👀 Follow me to see new projects and updates
